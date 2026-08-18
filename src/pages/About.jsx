@@ -1,6 +1,7 @@
 import React from 'react';
 import { SlideInLeft, SlideInRight, ScaleUp, FadeUp, TextReveal, StaggerContainer, StaggerItem } from '../components/MotionWrapper';
 import FoundersShowcase from '../components/FoundersShowcase';
+import TeamShowcase from '../components/TeamShowcase';
 import BrandMarquee from '../components/BrandMarquee';
 import PromoBannerCard from '../components/PromoBannerCard';
 
@@ -172,10 +173,13 @@ export default function About({ onNavigate }) {
       {/* ══ 3. FOUNDERS SHOWCASE BANNER ═══════════════════════════════ */}
       <FoundersShowcase onNavigate={onNavigate} />
 
-      {/* ══ 4. GLOBAL OEM BRAND COVERAGE MARQUEE ═════════════════════ */}
+      {/* ══ 4. MASTER ENGINEERING TEAM SHOWCASE ══════════════════════ */}
+      <TeamShowcase onNavigate={onNavigate} />
+
+      {/* ══ 5. GLOBAL OEM BRAND COVERAGE MARQUEE ═════════════════════ */}
       <BrandMarquee />
 
-      {/* ══ 5. PROMO CTA BANNER ══════════════════════════════════════ */}
+      {/* ══ 6. PROMO CTA BANNER ══════════════════════════════════════ */}
       <PromoBannerCard onNavigate={onNavigate} />
 
     </div>

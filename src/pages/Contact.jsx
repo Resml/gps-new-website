@@ -1,113 +1,123 @@
 import React from 'react';
 import QuoteForm from '../components/QuoteForm';
+import PromoBannerCard from '../components/PromoBannerCard';
 
-export default function Contact({ selectedSpindle, setSelectedSpindle }) {
+export default function Contact({ selectedSpindle, setSelectedSpindle, onNavigate }) {
   return (
     <div className="page-fade-enter-active">
-      {/* Sub Hero */}
-      <section className="sub-hero">
-        <div className="container sub-hero-content">
-          <div className="breadcrumbs">
-            <span>Home</span>
-            <span>/</span>
-            <span className="current">Request Quote</span>
+      {/* ══ 1. CONTACT HERO SECTION ════════════════════════ */}
+      <section style={{ padding: '4rem 0', background: '#f8fafc' }}>
+        <div className="container">
+          
+          {/* Top 2-Column Header Row */}
+          <div className="about-hero-header" style={{ alignItems: 'center' }}>
+            {/* Left: Eyebrow + Huge Title */}
+            <div>
+              <span style={{ fontSize: '0.82rem', fontWeight: 700, color: '#1d4ed8', letterSpacing: '0.12em', textTransform: 'uppercase', display: 'block', marginBottom: '1.25rem' }}>
+                CONTACT DESK
+              </span>
+              <h1 style={{ fontSize: 'clamp(3rem, 6vw, 4.2rem)', fontWeight: 700, color: '#111827', lineHeight: '1.1', margin: 0, letterSpacing: '-0.02em' }}>
+                Submit Rebuild Inquiry.
+              </h1>
+            </div>
+
+            {/* Right: Subheadline Paragraph */}
+            <div>
+              <p style={{ color: '#374151', fontSize: '1.05rem', lineHeight: '1.6', margin: 0, maxWidth: '420px', fontWeight: 500 }}>
+                Provide your technical spindle parameters and symptoms below. Our engineering desk will review and respond with a comprehensive breakdown within 2 hours.
+              </p>
+            </div>
           </div>
-          <h1 style={{ borderBottom: 'none', paddingBottom: 0, marginBottom: '0.5rem' }}>Submit Rebuild Inquiry</h1>
-          <p style={{ maxWidth: '600px', fontSize: '0.95rem', color: 'var(--text-secondary)' }}>
-            Provide your technical spindle parameters and symptoms below. Our engineering desk will review and respond within 2 hours.
-          </p>
+
+          <hr style={{ border: 'none', borderTop: '1px solid #e5e7eb', margin: '3.5rem 0' }} />
+
+          {/* Metrics Row */}
+          <div className="hero-metrics-4col">
+            <div className="hero-metric-item">
+              <div className="metric-val">2 Hours</div>
+              <div className="metric-lbl">Response Time</div>
+            </div>
+            <div className="hero-metric-item">
+              <div className="metric-val">24/7</div>
+              <div className="metric-lbl">Emergency Support</div>
+            </div>
+            <div className="hero-metric-item">
+              <div className="metric-val">Free</div>
+              <div className="metric-lbl">Pickup (Pune Area)</div>
+            </div>
+            <div className="hero-metric-item">
+              <div className="metric-val">Direct</div>
+              <div className="metric-lbl">Engineer Access</div>
+            </div>
+          </div>
+
         </div>
       </section>
 
       {/* Info & Form */}
-      <section className="section container">
-        <div className="grid-2">
-          {/* Support Data */}
-          <div>
-            <div style={{ marginBottom: '0.75rem' }}>
-              <span className="label-tag">Corporate Communication</span>
-            </div>
-            <h2>Spindle Rebuild Support Desk</h2>
-            <p>Our engineers provide diagnostics, technical assistance, and logistics coordination. Please locate direct hotline and mailing details below:</p>
-            
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem', marginTop: '2.5rem' }}>
-              <div className="b2b-card">
-                <h3 style={{ fontSize: '1rem', marginBottom: '2px', color: 'var(--accent-primary)' }}>Manufacturing Desk (Anil Vakude)</h3>
-                <p style={{ fontSize: '1.25rem', fontWeight: 700, color: 'var(--text-primary)', marginBottom: '4px' }}><a href="tel:+919764252188" style={{ color: 'inherit', textDecoration: 'none' }}>+91 97642 52188</a></p>
-                <p style={{ fontSize: '0.8rem', marginBottom: 0, color: 'var(--text-muted)' }}>For manufacturing, custom spindle orders and new enquiries.</p>
-              </div>
-              
-              <div className="b2b-card">
-                <h3 style={{ fontSize: '1rem', marginBottom: '2px', color: 'var(--accent-primary)' }}>Reconditioning Desk (Sachin Kuchekar)</h3>
-                <p style={{ fontSize: '1.25rem', fontWeight: 700, color: 'var(--text-primary)', marginBottom: '4px' }}><a href="tel:+919764032929" style={{ color: 'inherit', textDecoration: 'none' }}>+91 97640 32929</a></p>
-                <p style={{ fontSize: '0.8rem', marginBottom: 0, color: 'var(--text-muted)' }}>For urgent spindle repair &amp; emergency breakdown support. WhatsApp available 24×7.</p>
-              </div>
-
-              <div className="b2b-card">
-                <h3 style={{ fontSize: '1rem', marginBottom: '2px', color: 'var(--accent-primary)' }}>Email &amp; Tax Info</h3>
-                <p style={{ fontSize: '0.95rem', fontWeight: 700, color: 'var(--text-primary)', marginBottom: '4px' }}><a href="mailto:anilvakude@gpsspindles.com" style={{ color: 'inherit', textDecoration: 'none' }}>anilvakude@gpsspindles.com</a></p>
-                <p style={{ fontSize: '0.95rem', fontWeight: 700, color: 'var(--text-primary)', marginBottom: '4px' }}><a href="mailto:sachinkuchekar@gpsspindles.com" style={{ color: 'inherit', textDecoration: 'none' }}>sachinkuchekar@gpsspindles.com</a></p>
-                <p style={{ fontSize: '0.8rem', marginBottom: 0, color: 'var(--text-muted)', marginTop: '6px' }}><strong>GST No:</strong> 27AATFG1527D1ZF</p>
-              </div>
-
-              <div className="b2b-card">
-                <h3 style={{ fontSize: '1rem', marginBottom: '2px', color: 'var(--accent-primary)' }}>Workshop Address</h3>
-                <p style={{ fontSize: '0.9rem', fontWeight: 600, color: 'var(--text-primary)', marginBottom: '4px' }}>15/A/2, Shop No.3, GKD Industrial Estate,<br />Near Savli Dhaba, Nanded Phata, Sinhgad Road,<br />Pune – 411041, Maharashtra, India.</p>
-                <p style={{ fontSize: '0.8rem', marginBottom: 0, color: 'var(--text-muted)' }}>Free pickup available for Pune area clients. Drop-in welcome.</p>
-              </div>
-            </div>
-          </div>
-
-          {/* Form */}
-          <div>
-            <QuoteForm 
-              selectedSpindle={selectedSpindle} 
-              setSelectedSpindle={setSelectedSpindle} 
-            />
-          </div>
-        </div>
-      </section>
-
-      {/* Styled Blueprint Location Map */}
-      <section className="section alt-bg">
+      <section style={{ padding: '5rem 0', background: '#ffffff', borderBottom: '1px solid #e2e8f0' }}>
         <div className="container">
-          <div style={{ textAlign: 'center', marginBottom: '2rem', display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
-            <div style={{ marginBottom: '0.75rem' }}>
-              <span className="label-tag">Facility Location</span>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(350px, 1fr))', gap: '4rem' }}>
+            {/* Support Data */}
+            <div>
+              <span style={{ fontSize: '0.82rem', fontWeight: 700, color: '#1d4ed8', letterSpacing: '0.12em', textTransform: 'uppercase', display: 'block', marginBottom: '1rem' }}>
+                CORPORATE COMMUNICATION
+              </span>
+              <h2 style={{ fontSize: '2.2rem', fontWeight: 800, color: '#0f172a', lineHeight: '1.2', margin: '0 0 1.25rem 0', letterSpacing: '-0.02em', borderBottom: 'none', paddingBottom: 0 }}>
+                Spindle Rebuild Support Desk
+              </h2>
+              <p style={{ color: '#475569', fontSize: '1.05rem', lineHeight: '1.65', margin: '0 0 2.5rem 0' }}>
+                Our engineers provide diagnostics, technical assistance, and logistics coordination. Please locate direct hotline and mailing details below:
+              </p>
+              
+              <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
+                {/* Contact Cards - Redesigned */}
+                <div style={{ background: '#f8fafc', border: '1px solid #e2e8f0', borderRadius: '12px', padding: '1.5rem', transition: 'box-shadow 0.2s ease', cursor: 'pointer' }} onMouseOver={e => e.currentTarget.style.boxShadow = '0 4px 12px rgba(15,23,42,0.05)'} onMouseOut={e => e.currentTarget.style.boxShadow = 'none'}>
+                  <h3 style={{ fontSize: '0.85rem', fontWeight: 700, color: '#1d4ed8', letterSpacing: '0.05em', textTransform: 'uppercase', marginBottom: '8px' }}>Manufacturing Desk (Anil Vakude)</h3>
+                  <p style={{ fontSize: '1.35rem', fontWeight: 800, color: '#0f172a', marginBottom: '6px' }}><a href="tel:+919764252188" style={{ color: 'inherit', textDecoration: 'none' }}>+91 97642 52188</a></p>
+                  <p style={{ fontSize: '0.9rem', color: '#64748b', margin: 0, lineHeight: 1.5 }}>For manufacturing, custom spindle orders and new enquiries.</p>
+                </div>
+                
+                <div style={{ background: '#f8fafc', border: '1px solid #e2e8f0', borderRadius: '12px', padding: '1.5rem', transition: 'box-shadow 0.2s ease', cursor: 'pointer' }} onMouseOver={e => e.currentTarget.style.boxShadow = '0 4px 12px rgba(15,23,42,0.05)'} onMouseOut={e => e.currentTarget.style.boxShadow = 'none'}>
+                  <h3 style={{ fontSize: '0.85rem', fontWeight: 700, color: '#1d4ed8', letterSpacing: '0.05em', textTransform: 'uppercase', marginBottom: '8px' }}>Reconditioning Desk (Sachin Kuchekar)</h3>
+                  <p style={{ fontSize: '1.35rem', fontWeight: 800, color: '#0f172a', marginBottom: '6px' }}><a href="tel:+919764032929" style={{ color: 'inherit', textDecoration: 'none' }}>+91 97640 32929</a></p>
+                  <p style={{ fontSize: '0.9rem', color: '#64748b', margin: 0, lineHeight: 1.5 }}>For urgent spindle repair &amp; emergency breakdown support. WhatsApp available 24×7.</p>
+                </div>
+
+                <div style={{ background: '#f8fafc', border: '1px solid #e2e8f0', borderRadius: '12px', padding: '1.5rem' }}>
+                  <h3 style={{ fontSize: '0.85rem', fontWeight: 700, color: '#1d4ed8', letterSpacing: '0.05em', textTransform: 'uppercase', marginBottom: '12px' }}>Email &amp; Tax Info</h3>
+                  <p style={{ fontSize: '1rem', fontWeight: 700, color: '#0f172a', marginBottom: '6px' }}><a href="mailto:anilvakude@gpsspindles.com" style={{ color: 'inherit', textDecoration: 'none' }}>anilvakude@gpsspindles.com</a></p>
+                  <p style={{ fontSize: '1rem', fontWeight: 700, color: '#0f172a', marginBottom: '12px' }}><a href="mailto:sachinkuchekar@gpsspindles.com" style={{ color: 'inherit', textDecoration: 'none' }}>sachinkuchekar@gpsspindles.com</a></p>
+                  <div style={{ height: '1px', background: '#e2e8f0', margin: '12px 0' }} />
+                  <p style={{ fontSize: '0.85rem', color: '#64748b', margin: 0 }}><strong>GST No:</strong> 27AATFG1527D1ZF</p>
+                </div>
+
+                <div style={{ background: '#f8fafc', border: '1px solid #e2e8f0', borderRadius: '12px', padding: '1.5rem' }}>
+                  <h3 style={{ fontSize: '0.85rem', fontWeight: 700, color: '#1d4ed8', letterSpacing: '0.05em', textTransform: 'uppercase', marginBottom: '8px' }}>Workshop Address</h3>
+                  <p style={{ fontSize: '0.95rem', fontWeight: 600, color: '#0f172a', marginBottom: '8px', lineHeight: 1.6 }}>15/A/2, Shop No.3, GKD Industrial Estate,<br />Near Savli Dhaba, Nanded Phata, Sinhgad Road,<br />Pune – 411041, Maharashtra, India.</p>
+                  <p style={{ fontSize: '0.85rem', color: '#64748b', margin: 0 }}>Free pickup available for Pune area clients. Drop-in welcome.</p>
+                </div>
+              </div>
             </div>
-            <h2 style={{ marginBottom: 0 }}>Pune Workshop &amp; Facility</h2>
-          </div>
-          
-          <div style={{ width: '100%', height: '350px', borderRadius: 'var(--radius-md)', overflow: 'hidden', border: '1px solid var(--border-color)', position: 'relative', background: '#f8fafc', boxShadow: 'var(--shadow-sm)' }}>
-            <div style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', fill: 'none', background: 'linear-gradient(rgba(15, 23, 42, 0.02) 1px, transparent 1px), linear-gradient(90deg, rgba(15, 23, 42, 0.02) 1px, transparent 1px)', backgroundSize: '20px 20px' }}></div>
-            
-            <svg style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', opacity: 0.15 }} xmlns="http://www.w3.org/2000/svg">
-              <line x1="0" y1="100" x2="1200" y2="100" stroke="#0f172a" strokeWidth="4" />
-              <line x1="200" y1="0" x2="200" y2="400" stroke="#0f172a" strokeWidth="4" />
-              <line x1="500" y1="0" x2="500" y2="400" stroke="#0f172a" strokeWidth="6" />
-              <line x1="0" y1="250" x2="1200" y2="250" stroke="#0f172a" strokeWidth="5" />
-              <path d="M 0 350 Q 300 200 600 350 T 1200 350" fill="none" stroke="#475569" strokeWidth="3" strokeDasharray="5 5" />
-            </svg>
- 
-            <div style={{ position: 'absolute', top: '50%', left: '50%', transform: 'translate(-50%, -50%)', display: 'flex', flexDirection: 'column', alignItems: 'center', zIndex: 10 }}>
-              <div style={{ position: 'absolute', width: '32px', height: '32px', borderRadius: '50%', border: '2px solid var(--accent-primary)', animation: 'pulse 2.2s infinite', transform: 'scale(0.5)', opacity: 0.8 }}></div>
-              <div style={{ width: '14px', height: '14px', borderRadius: '50% 50% 50% 0', background: 'var(--accent-primary)', transform: 'rotate(-45deg)' }}></div>
-              <div className="b2b-card" style={{ marginTop: '12px', padding: '0.4rem 0.8rem', fontSize: '0.75rem', borderRadius: 'var(--radius-md)', textAlign: 'center', whiteSpace: 'nowrap', boxShadow: 'var(--shadow-sm)', backgroundColor: '#ffffff' }}>
-                <strong style={{ color: 'var(--text-primary)', display: 'block' }}>General Precision Spindles Workshop</strong>
-                <span style={{ color: 'var(--text-secondary)' }}>Pune, India</span>
+
+            {/* Form */}
+            <div>
+              <div style={{ background: '#ffffff', padding: '2.5rem', borderRadius: '16px', boxShadow: '0 10px 40px -10px rgba(15,23,42,0.08)', border: '1px solid #e2e8f0', position: 'sticky', top: '120px' }}>
+                <div style={{ marginBottom: '2rem' }}>
+                  <h3 style={{ fontSize: '1.5rem', fontWeight: 800, color: '#0f172a', margin: '0 0 0.5rem 0' }}>Request a Quote</h3>
+                  <p style={{ fontSize: '0.95rem', color: '#64748b', margin: 0 }}>Fill out the form below and we will get back to you shortly.</p>
+                </div>
+                <QuoteForm 
+                  selectedSpindle={selectedSpindle} 
+                  setSelectedSpindle={setSelectedSpindle} 
+                />
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Embedded style keyframe for map pin animation */}
-      <style>{`
-        @keyframes pulse {
-          0% { transform: scale(0.5); opacity: 1; }
-          100% { transform: scale(2.2); opacity: 0; }
-        }
-      `}</style>
+      <PromoBannerCard onNavigate={onNavigate} />
     </div>
   );
 }

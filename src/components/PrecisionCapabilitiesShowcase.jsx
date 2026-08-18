@@ -87,10 +87,10 @@ export default function PrecisionCapabilitiesShowcase({ onNavigate }) {
           {/* Left Image */}
           <ScaleUp>
             <div style={{ borderRadius: '20px', overflow: 'hidden', border: '1px solid #cbd5e1', boxShadow: '0 20px 48px -10px rgba(15,23,42,0.12)', position: 'relative' }}>
-              <img src="/images/sensor.png" alt="Sensor-Based Dynamic Balancing" style={{ width: '100%', height: '380px', objectFit: 'cover', display: 'block' }} />
+              <img src="/images/fft_vibration_analyzer.jpg" alt="SKF Microlog GX FFT Vibration Spectrum Analyzer" style={{ width: '100%', height: '380px', objectFit: 'cover', objectPosition: 'center 40%', display: 'block' }} />
               <div style={{ position: 'absolute', bottom: 0, left: 0, right: 0, background: 'linear-gradient(180deg, transparent, rgba(15,23,42,0.92))', padding: '1.25rem', color: '#ffffff' }}>
-                <span style={{ fontSize: '0.75rem', fontWeight: 800, color: '#93c5fd', textTransform: 'uppercase' }}>ISO 1940-1 G0.4 BALANCING STAND</span>
-                <h4 style={{ fontSize: '1.05rem', fontWeight: 900, color: '#ffffff', margin: '2px 0 0 0' }}>Real-Time Dual-Plane Vibration Diagnostics</h4>
+                <span style={{ fontSize: '0.75rem', fontWeight: 800, color: '#93c5fd', textTransform: 'uppercase' }}>SKF MICROLOG ANALYZER GX</span>
+                <h4 style={{ fontSize: '1.05rem', fontWeight: 900, color: '#ffffff', margin: '2px 0 0 0' }}>Real-Time FFT Vibration &amp; Spectrum Diagnostics</h4>
               </div>
             </div>
           </ScaleUp>

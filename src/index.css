@@ -8260,3 +8260,808 @@ svg {
     font-size: 0.82rem !important;
   }
 }
+
+/* 5x2 Clean Team Photo Grid */
+.team-photo-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1.5rem;
+}
+
+@media (max-width: 1024px) {
+  .team-photo-grid {
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 1.25rem !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .team-photo-grid {
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 1rem !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .team-photo-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 0.75rem !important;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════ */
+/* CAPABILITIES PAGE RESPONSIVE STYLES                         */
+/* ═══════════════════════════════════════════════════════════ */
+
+/* 1. Facility Infrastructure Showcase */
+.facility-showcase-card {
+  background: #ffffff;
+  border-radius: 24px;
+  border: 1px solid #cbd5e1;
+  overflow: hidden;
+  box-shadow: 0 12px 36px rgba(15, 23, 42, 0.08);
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  align-items: stretch;
+}
+
+.facility-showcase-photo {
+  position: relative;
+  background: #f8fafc;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  min-height: 380px;
+}
+
+.facility-showcase-photo img {
+  width: 100%;
+  height: 100%;
+  max-height: 360px;
+  object-fit: cover;
+  border-radius: 16px;
+  display: block;
+}
+
+.facility-showcase-badge {
+  position: absolute;
+  top: 24px;
+  left: 24px;
+  background: rgba(15, 23, 42, 0.88);
+  backdrop-filter: blur(8px);
+  color: #ffffff;
+  padding: 6px 14px;
+  border-radius: 10px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  z-index: 2;
+}
+
+.facility-showcase-content {
+  padding: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.facility-showcase-title {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1.3;
+  margin-bottom: 1rem;
+}
+
+.facility-showcase-desc {
+  color: #475569;
+  font-size: 0.94rem;
+  line-height: 1.65;
+  margin-bottom: 1.75rem;
+}
+
+.facility-showcase-specs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  border-top: 1px solid #e2e8f0;
+  padding-top: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.facility-spec-label {
+  font-size: 0.74rem;
+  color: #64748b;
+  font-weight: 700;
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 2px;
+}
+
+.facility-spec-val {
+  font-size: 0.95rem;
+  color: #1d4ed8;
+  font-weight: 800;
+  display: block;
+}
+
+.facility-showcase-bullets {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border-top: 1px solid #e2e8f0;
+  padding-top: 1.25rem;
+}
+
+.facility-showcase-bullet {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  color: #334155;
+  font-size: 0.88rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+  line-height: 1.5;
+}
+
+.facility-tabs-bar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 2.5rem;
+  flex-wrap: wrap;
+}
+
+.facility-tab-btn {
+  padding: 0.75rem 1.4rem;
+  border-radius: 12px;
+  font-weight: 800;
+  font-size: 0.88rem;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  white-space: nowrap;
+}
+
+/* 2. Equipment Specification Matrix */
+.capabilities-filter-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.capabilities-search-box {
+  position: relative;
+  flex-grow: 1;
+  max-width: 420px;
+}
+
+.capabilities-filter-pills {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.capabilities-specs-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.capabilities-spec-card {
+  background: #ffffff;
+  border-radius: 20px;
+  border: 1px solid #cbd5e1;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  height: 100%;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+.capabilities-spec-card.no-image {
+  grid-template-columns: 1fr;
+}
+
+.capabilities-spec-card-content {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.capabilities-spec-card-img-wrap {
+  background: #f8fafc;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem;
+  border-left: 1px solid #e2e8f0;
+  min-height: 220px;
+}
+
+.capabilities-spec-card-img-wrap img {
+  width: 100%;
+  height: 100%;
+  max-height: 280px;
+  transform: scale(1.15);
+  object-fit: contain;
+  display: block;
+  filter: drop-shadow(0 12px 28px rgba(15, 23, 42, 0.14));
+}
+
+/* 3. Quality & Metrology Standards Grid */
+.capabilities-standards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.capabilities-standard-card {
+  background: #ffffff;
+  border-radius: 20px;
+  border: 1px solid #cbd5e1;
+  padding: 2rem;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+  height: 100%;
+}
+
+/* ═══════════════════════════════════════════════════════════ */
+/* CAPABILITIES MEDIA QUERIES                                  */
+/* ═══════════════════════════════════════════════════════════ */
+
+@media (max-width: 992px) {
+  .facility-showcase-card {
+    grid-template-columns: 1fr !important;
+    border-radius: 20px !important;
+  }
+
+  .facility-showcase-photo {
+    min-height: 280px !important;
+    height: 300px !important;
+  }
+
+  .facility-showcase-content {
+    padding: 2rem 1.75rem !important;
+  }
+
+  .capabilities-specs-grid {
+    grid-template-columns: 1fr !important;
+    gap: 1.75rem !important;
+  }
+
+  .capabilities-standards-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 1.25rem !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .capabilities-section {
+    padding: 3.5rem 0 !important;
+  }
+
+  .capabilities-search-box {
+    max-width: 100% !important;
+    width: 100% !important;
+    flex: 1 1 100% !important;
+  }
+
+  .capabilities-filter-pills {
+    width: 100% !important;
+    overflow-x: auto !important;
+    flex-wrap: nowrap !important;
+    padding-bottom: 6px !important;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .capabilities-filter-pills::-webkit-scrollbar {
+    display: none;
+  }
+
+  .capabilities-filter-pills button {
+    flex-shrink: 0 !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .facility-showcase-card {
+    border-radius: 18px !important;
+  }
+
+  .facility-showcase-photo {
+    min-height: 220px !important;
+    height: 230px !important;
+    padding: 0.75rem !important;
+  }
+
+  .facility-showcase-badge {
+    top: 14px !important;
+    left: 14px !important;
+    padding: 5px 10px !important;
+    font-size: 0.72rem !important;
+  }
+
+  .facility-showcase-content {
+    padding: 1.5rem 1.25rem !important;
+  }
+
+  .facility-showcase-title {
+    font-size: 1.35rem !important;
+    margin-bottom: 0.75rem !important;
+  }
+
+  .facility-showcase-desc {
+    font-size: 0.88rem !important;
+    line-height: 1.6 !important;
+    margin-bottom: 1.25rem !important;
+  }
+
+  .facility-showcase-specs {
+    gap: 1rem 0.75rem !important;
+    padding-top: 1rem !important;
+    margin-bottom: 1.25rem !important;
+  }
+
+  .facility-spec-label {
+    font-size: 0.7rem !important;
+  }
+
+  .facility-spec-val {
+    font-size: 0.88rem !important;
+  }
+
+  .facility-tabs-bar {
+    gap: 8px !important;
+    margin-bottom: 1.5rem !important;
+  }
+
+  .facility-tab-btn {
+    padding: 0.6rem 0.9rem !important;
+    font-size: 0.8rem !important;
+    border-radius: 10px !important;
+    flex: 1 1 calc(50% - 8px) !important;
+    text-align: center !important;
+    white-space: normal !important;
+  }
+
+  .capabilities-spec-card {
+    grid-template-columns: 1fr !important;
+    border-radius: 18px !important;
+  }
+
+  .capabilities-spec-card-content {
+    padding: 1.5rem 1.25rem !important;
+  }
+
+  .capabilities-spec-card-img-wrap {
+    border-left: none !important;
+    border-top: 1px solid #e2e8f0 !important;
+    padding: 1.25rem !important;
+    min-height: 190px !important;
+    max-height: 220px !important;
+  }
+
+  .capabilities-spec-card-img-wrap img {
+    max-height: 180px !important;
+    transform: scale(1.02) !important;
+  }
+
+  .capabilities-standards-grid {
+    grid-template-columns: 1fr !important;
+    gap: 1rem !important;
+  }
+
+  .capabilities-standard-card {
+    padding: 1.5rem 1.25rem !important;
+    border-radius: 16px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .facility-tab-btn {
+    flex: 1 1 100% !important;
+    text-align: center !important;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════ */
+/* PRODUCTS PAGE RESPONSIVE STYLES                             */
+/* ═══════════════════════════════════════════════════════════ */
+
+/* Section Padding */
+.products-section {
+  padding: 4rem 0;
+}
+
+/* 1. Catalog Controls & Filters */
+.products-filter-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.25rem;
+  margin-bottom: 2.5rem;
+  flex-wrap: wrap;
+}
+
+.products-categories-pills {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.products-category-btn {
+  padding: 0.65rem 1.3rem;
+  border-radius: 12px;
+  font-weight: 800;
+  font-size: 0.88rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.products-controls-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.products-search-box {
+  position: relative;
+  min-width: 240px;
+}
+
+.products-view-toggle {
+  display: flex;
+  background: #f1f5f9;
+  padding: 3px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+}
+
+.products-toggle-btn {
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  border: none;
+  font-weight: 800;
+  font-size: 0.82rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* 2. Product Grid Cards */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.product-card {
+  background: #ffffff;
+  border-radius: 20px;
+  border: 1px solid #cbd5e1;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 36px rgba(15, 23, 42, 0.12);
+}
+
+.product-card-img-wrap {
+  background: #f8fafc;
+  height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  position: relative;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.product-card-img-wrap img {
+  width: 100%;
+  height: 100%;
+  max-height: 190px;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 24px rgba(15, 23, 42, 0.12));
+}
+
+.product-badge-left {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  background: #1d4ed8;
+  color: #ffffff;
+  padding: 4px 10px;
+  border-radius: 6px;
+  fontSize: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  z-index: 2;
+}
+
+.product-badge-right {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: rgba(15, 23, 42, 0.85);
+  backdrop-filter: blur(4px);
+  color: #ffffff;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 900;
+  z-index: 2;
+}
+
+.product-card-body {
+  padding: 1.75rem;
+}
+
+.product-card-title {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1.3;
+  margin-bottom: 0.65rem;
+}
+
+.product-card-desc {
+  color: #475569;
+  font-size: 0.88rem;
+  line-height: 1.6;
+  margin-bottom: 1.25rem;
+}
+
+.product-specs-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.85rem 0.75rem;
+  border-top: 1px solid #e2e8f0;
+  padding-top: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.product-spec-label {
+  font-size: 0.72rem;
+  color: #64748b;
+  font-weight: 700;
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin-bottom: 2px;
+}
+
+.product-spec-val {
+  font-size: 0.88rem;
+  color: #1d4ed8;
+  font-weight: 800;
+  display: block;
+}
+
+.product-card-footer {
+  padding: 0 1.75rem 1.75rem 1.75rem;
+}
+
+.product-card-actions {
+  display: flex;
+  gap: 10px;
+}
+
+/* 3. Matrix Table View */
+.products-matrix-table-wrap {
+  border-radius: 20px;
+  border: 1px solid #cbd5e1;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
+  background: #ffffff;
+}
+
+.products-matrix-inner {
+  min-width: 820px;
+}
+
+/* 4. Engineering Selection Guide Grid */
+.products-guide-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.products-guide-card {
+  background: #ffffff;
+  border-radius: 20px;
+  border: 1px solid #cbd5e1;
+  padding: 2.5rem;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* 5. Floating Compare Tray */
+.floating-compare-tray {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #0f172a;
+  color: #ffffff;
+  padding: 0.75rem 1.5rem;
+  border-radius: 99px;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.4);
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  z-index: 900;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* 6. Modals */
+.product-modal-box {
+  background: #ffffff;
+  border-radius: 24px;
+  max-width: 900px;
+  width: 100%;
+  overflow: hidden;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+  border: 1px solid #cbd5e1;
+}
+
+.compare-modal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.25rem;
+}
+
+/* ═══════════════════════════════════════════════════════════ */
+/* PRODUCTS MEDIA QUERIES                                      */
+/* ═══════════════════════════════════════════════════════════ */
+
+@media (max-width: 1024px) {
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 1.5rem !important;
+  }
+
+  .products-guide-grid {
+    grid-template-columns: 1fr !important;
+    gap: 1.75rem !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .products-section {
+    padding: 3rem 0 !important;
+  }
+
+  .products-filter-bar {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 1rem !important;
+    margin-bottom: 1.75rem !important;
+  }
+
+  .products-categories-pills {
+    width: 100% !important;
+    overflow-x: auto !important;
+    flex-wrap: nowrap !important;
+    padding-bottom: 6px !important;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .products-categories-pills::-webkit-scrollbar {
+    display: none;
+  }
+
+  .products-category-btn {
+    flex-shrink: 0 !important;
+    padding: 0.55rem 1.1rem !important;
+    font-size: 0.82rem !important;
+    border-radius: 10px !important;
+  }
+
+  .products-controls-right {
+    width: 100% !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 0.75rem !important;
+  }
+
+  .products-search-box {
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  .products-view-toggle {
+    width: 100% !important;
+    display: flex !important;
+  }
+
+  .products-toggle-btn {
+    flex: 1 !important;
+    text-align: center !important;
+    padding: 0.55rem !important;
+  }
+
+  .products-grid {
+    grid-template-columns: 1fr !important;
+    gap: 1.5rem !important;
+  }
+
+  .product-card {
+    border-radius: 18px !important;
+  }
+
+  .product-card-img-wrap {
+    height: 200px !important;
+    padding: 1.25rem !important;
+  }
+
+  .product-card-body {
+    padding: 1.35rem 1.25rem !important;
+  }
+
+  .product-card-title {
+    font-size: 1.25rem !important;
+  }
+
+  .product-card-footer {
+    padding: 0 1.25rem 1.25rem 1.25rem !important;
+  }
+
+  .products-guide-card {
+    padding: 1.5rem 1.25rem !important;
+    border-radius: 16px !important;
+  }
+
+  .floating-compare-tray {
+    width: calc(100% - 2rem) !important;
+    max-width: 440px !important;
+    border-radius: 16px !important;
+    flex-direction: column !important;
+    gap: 0.6rem !important;
+    padding: 0.75rem 1rem !important;
+    text-align: center !important;
+    bottom: 16px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .product-card-actions {
+    flex-direction: column !important;
+    gap: 8px !important;
+  }
+
+  .product-card-actions button {
+    width: 100% !important;
+    flex: none !important;
+  }
+
+  .product-modal-box {
+    border-radius: 16px !important;
+  }
+}

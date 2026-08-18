@@ -142,7 +142,7 @@ const upgrades = [
     title: 'Stator Winding & Encoder Synchronization',
     body: 'Integrated motor spindles often suffer stator short-circuits from coolant ingress. We rewind coils in-house, apply vacuum-pressure impregnation (VPI) epoxy, and calibrate Heidenhain / Fanuc / Kessler encoders to ensure accurate tool change orientation.',
     stat: 'IN-HOUSE VPI EPOXY PROCESS',
-    image: '/images/upgrade-bg-adobe-12.png',
+    image: '/images/vpi_motor_stator_rewinding_og.png',
     navTarget: 'contact',
     navLabel: 'STATOR REWINDING DETAILS',
   },
