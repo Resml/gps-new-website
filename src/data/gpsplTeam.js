@@ -93,7 +93,7 @@ export const GPSPL_TEAM = [
     phone: '+91 72768 19767',
     rawPhone: '+917276819767',
     waPhone: '917276819767',
-    email: '',
+    email: 'sales@gpsspindles.com',
     photo: null,
     qrImg: '/images/qr/shailesh.png',
   },
